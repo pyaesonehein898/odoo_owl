@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="todo_app_root_menu"
+        name="To-Do App"
+        sequence="10" />
+
+    <menuitem id="todo_app_menu"
+        name="Tasks"
+        parent="todo_app_root_menu"
+        action="todo_app_action"
+        sequence="20" />
+
+    
+    <menuitem id="todo_dashboard_menu"
+              name="Dashboard"
+              parent="todo_app_root_menu"
+              action="action_todo_dashboard"
+              sequence="30"/>
+
+    <menuitem id="todo_list_menu"
+              name="ToDo List"
+              parent="todo_app_root_menu"
+              action="action_todo_list"
+              sequence="30"/>
+</odoo>
